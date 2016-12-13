@@ -16,7 +16,8 @@ For this, the following objectives are set:
 #Group organization
 
 This project can be divided into three main parts: software, mechanical design and electronics design. Since our group consists on engineers from different specializations the following team set-up is set:
+
 *Mechanical design: Main : Luis, Antonio Perez. Collaborator: Pelayo Choya.
 *Electronics design: Main : Antonio Rincón, Pelayo Choya.
-+Software: Zuo.
+*Software: Zuo.
  

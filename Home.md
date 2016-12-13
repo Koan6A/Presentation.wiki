@@ -20,4 +20,7 @@ This project can be divided into three main parts: software, mechanical design a
 * Mechanical design: Main : Luis, Antonio Perez. Collaborator: Pelayo Choya.
 * Electronics design: Main : Antonio Rincón, Pelayo Choya.
 * Software: Zuo.
- 
+
+#Ideas
+
+In order to get ideas, the state of the art has been consulted. Thus, the most interesting projects have been taken and classified in :[Documentation Repository](https://github.com/Koan6A/Snake-Robot-Documentation.git) . 

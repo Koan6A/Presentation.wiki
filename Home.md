@@ -23,4 +23,4 @@ This project can be divided into three main parts: software, mechanical design a
 
 #Ideas
 
-In order to get ideas, the state of the art has been consulted. Thus, the most interesting projects have been taken and classified in : [Documentation Repository](https://github.com/Koan6A/Snake-Robot-Documentation.git) . 
+In order to get ideas, the state of the art has been consulted. Thus, the most interesting projects have been taken and classified in : [Documentation Repository](https://github.com/Koan6A/Snake-Robot-Documentation.git) . This repository has been divided into HW documentation and mechanics documentation. Besides, one folder named "Paper" is used for holding the most interesting paper for this project.

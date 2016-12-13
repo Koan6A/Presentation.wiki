@@ -6,7 +6,9 @@ For this, the following objectives are set:
 ## Major objectives
 * Build a snake able to move on the ground.
 * Build a 3D printable snake robot.
+
 ## Minor objectives
+
 * Build a snake able to move on the water.
 * Simulate the system.
 * Avoid obstacles.

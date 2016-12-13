@@ -29,12 +29,12 @@ In order to get ideas, the state of the art has been consulted. Thus, the most i
 
 | Activities                      | Duration      |  Observations |
 | --------------------------      | ------------- |   ----------- |
-| 1. Approach of the problem      | 1 weeks       |    Achieved     |
-| 2. Choice of mechanism          | 1 weeks       |    Achieved     |
-| 3. Searches of information      | 1 weeks       |    Achieved     |
-| 4. Approach of the solution     | 1 weeks       |    Achieved     |
-| 5. Requirements and limitations | 1 weeks       |    Achieved     |
-| 6. Possible solutions           | 1 weeks       |    Achieved     |
+| 1. Approach of the problem      | 1 weeks       |    Achieved   |
+| 2. Choice of mechanism          | 1 weeks       |    Achieved   |
+| 3. Searches of information      | 1 weeks       |    Achieved   |
+| 4. Approach of the solution     | 1 weeks       |    Achieved   |
+| 5. Requirements and limitations | 1 weeks       |    Achieved   |
+| 6. Possible solutions           | 1 weeks       |    Achieved   |
 | 7. Design of the prototype      | 1 weeks       | 
 | 8. Review of the design for changes and improvements | 1 weeks       |
 | 9. Acquisition of materials and manufacturing | 1 weeks | Subject to changes, to the possibility of acquiring |
